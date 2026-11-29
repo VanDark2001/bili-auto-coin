@@ -1,0 +1,6 @@
+{
+  "name": "bili-auto-coin-dev",
+  "private": true,
+  "type": "module",
+  "description": "开发期自测脚本（Chrome 不会加载这个目录）"
+}
